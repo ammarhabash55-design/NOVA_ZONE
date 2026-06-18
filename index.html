@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Zone - افضل هكات بل عالم</title>
+  <style>
+    /* كود الـ CSS الخاص بك كما هو... */
+    
+    /* تنسيق نافذة التحقق */
+    #captcha-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.98);
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .btn-verify {
+      padding: 15px 40px;
+      margin-top: 25px;
+      background: linear-gradient(135deg, #ff003c, #990024);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 18px;
+      box-shadow: 0 0 20px rgba(255, 0, 60, 0.5);
+      transition: 0.3s;
+    }
+    .btn-verify:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(255, 0, 60, 0.8);
+    }
+  </style>
+</head>
+<body dir="rtl">
+
+  <div id="captcha-overlay">
+    <h2 style="font-size: 32px; margin-bottom: 10px;">Nova <span style="color: #ff0000;">Zone</span></h2>
+    <p>يرجى إثبات أنك لست روبوت للدخول إلى المتجر</p>
+    <button class="btn-verify" onclick="verifyUser()">أنا لست روبوت</button>
+  </div>
+
+  <nav class="top-nav">
+    </nav>
+
+  <script>
+    function verifyUser() {
+      // إخفاء النافذة بتأثير تلاشي
+      const overlay = document.getElementById('captcha-overlay');
+      overlay.style.opacity = '0';
+      setTimeout(() => {
+        overlay.style.display = 'none';
+      }, 500);
+    }
+  </script>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Zone -  افضل هكات بل عالم</title>
+  
+  <style>
+    /* ==========================================================================
+       1. الإعدادات العامة والمتغيرات (فخامة الألوان وثبات الخطوط)
+       ========================================================================== */
+    :root {
+      --bg-main: #000000;          /* خلفية الموقع الأساسية الداكنة */
+      --bg-card: #f0020246;          /* خلفية العناصر والبطاقات */
+      --bg-sidebar: #000000;       /* خلفية القائمة الجانبية */
+      --accent-red: #f5f4f7;       /* الأحمر النيون الفخم */
+      --accent-red-hover: #e60036; /* الأحمر عند التمرير */
+      --text-main: #ff000096;        /* النص الأساسي */
+      --text-muted: #f5080898;       /* النص الفرعي */
+      --border-color: #161f38;     /* لون الحدود الناعمة */
+      --discord-color: #5865F2;    /* لون ديسكورد الرسمي */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    /* تحسين شكل شريط التمرير */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-main);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1b2646;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--accent-red);
+    }
+
+    /* ==========================================================================
+       2. الهيدر (الشريط العلوي المتناسق)
+       ========================================================================== */
+    .top-nav {
+      background-color: #edeef311;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .btn-discord-nav {
+      background-color: rgba(88, 101, 242, 0.1);
+      color: #9aa5ff;
+      border: 1px solid rgba(88, 101, 242, 0.3);
+      padding: 8px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-discord-nav:hover {
+      background-color: var(--discord-color);
+      color: #ffffff;
+      box-shadow: 0 0 15px rgba(88, 101, 242, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .lang-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #0d1326;
+      padding: 4px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .nav-lang-btn {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+      background: transparent;
+      color: var(--text-muted);
+    }
+
+    .nav-lang-btn[data-lang="ar"] {
+      background-color: var(--accent-red);
+      color: #ffffff;
+    }
+    .nav-lang-btn[data-lang="ar"]:hover {
+      background-color: var(--accent-red-hover);
+    }
+    .nav-lang-btn[data-lang="en"]:hover {
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    .nav-right-side {
+      display: flex;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      padding: 14px 0;
+      position: relative;
+    }
+
+    .nav-links a:hover, .nav-links li.active a {
+      color: #ffffff;
+    }
+
+    /* تأثير الخط السفلي النيوني الأحمر المماثل للصورة */
+    .nav-links li a::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: var(--accent-red);
+      border-radius: 2px;
+      box-shadow: 0 0 12px var(--accent-red);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links li.active a::after, .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    .logo-wrapper {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-text {
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .logo-text span {
+      color: var(--accent-red);
+      text-shadow: 0 0 10px rgba(255, 0, 60, 0.5);
+    }
+
+    .help-btn-red {
+      background: linear-gradient(135deg, #ff003c, #990024);
+      color: white;
+      border: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(255, 0, 60, 0.3);
+    }
+    .help-btn-red:hover {
+      transform: rotate(15deg) scale(1.05);
+      box-shadow: 0 4px 20px rgba(255, 0, 60, 0.6);
+    }
+
+    /* ==========================================================================
+       3. تقسيم الصفحة (الـ Grid والتوزيع المتجاوب)
+       ========================================================================== */
+    .container {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      min-height: calc(100vh - 70px);
+    }
+
+    .sidebar {
+      background-color: var(--bg-sidebar);
+      border-left: 1px solid var(--border-color);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .sidebar-header h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .sidebar-header .subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .search-container {
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      background-color: #0c1121;
+      border: 1px solid var(--border-color);
+      padding: 12px 40px 12px 16px;
+      border-radius: 10px;
+      color: white;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent-red);
+      box-shadow: 0 0 10px rgba(255, 0, 60, 0.2);
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      right: 14px;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .stats-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .stat {
+      background: linear-gradient(145deg, #0d1326, #111a35);
+      border: 1px solid var(--border-color);
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .stat:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 0, 60, 0.3);
+    }
+
+    .stat-value {
+      display: block;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--accent-red);
+      text-shadow: 0 0 8px rgba(255, 0, 60, 0.3);
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .filters, .games {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .filters h3, .games h3 {
+      font-size: 14px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+      margin-bottom: 5px;
+      font-weight: 700;
+    }
+
+    .filter-link, .game-item {
+      background-color: #0c1121;
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: right;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .filter-link:hover, .game-item:hover {
+      background-color: #121930;
+      color: #ffffff;
+      border-color: #24335c;
+      padding-right: 22px;
+    }
+
+    .filter-link.active {
+      background: linear-gradient(90deg, var(--accent-red), #b3002a);
+      color: white;
+      border: none;
+      box-shadow: 0 4px 12px rgba(255, 0, 60, 0.3);
+    }
+
+    .game-item {
+      display: block;
+    }
+
+    /* ==========================================================================
+       4. القسم الرئيسي والتصميم الفخم الجديد للكروت
+       ========================================================================== */
+    .main-content {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .hero-section {
+      background: linear-gradient(135deg, rgba(255, 0, 60, 0.15) 0%, rgba(6, 9, 19, 0) 60%), 
+                  url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070') no-repeat center/cover;
+      border: 1px solid var(--border-color);
+      padding: 60px;
+      border-radius: 20px;
+      position: relative;
+      box-shadow: inset 0 0 100px rgba(0,0,0,0.8);
+    }
+
+    .hero-label {
+      background-color: var(--accent-red);
+      color: white;
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      box-shadow: 0 0 10px var(--accent-red);
+    }
+
+    .hero-title {
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 15px;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: #b9c4d6;
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .mods-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 25px;
+      width: 100%;
+    }
+
+    .mod-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mod-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent-red);
+      box-shadow: 0 10px 30px rgba(255, 0, 60, 0.2);
+    }
+
+    .mod-img-wrapper {
+      position: relative;
+      width: 100%;
+      height: 170px;
+      background-color: #05070c;
+      overflow: hidden;
+    }
+
+    .mod-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .mod-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background-color: var(--accent-red);
+      color: white;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: bold;
+      z-index: 5;
+    }
+
+    .mod-details {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .mod-title {
+      font-size: 17px;
+      font-weight: bold;
+      color: #ffffff;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .mod-title:hover {
+      color: var(--accent-red);
+    }
+
+    .mod-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .mod-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto; 
+      padding-top: 12px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .mod-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .stat-item.rating {
+      color: #ffb800;
+    }
+
+    .btn-download {
+      background-color: #111625;
+      color: #ffffff;
+      border: 1px solid #1f273d;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-download:hover {
+      background-color: var(--accent-red);
+      border-color: var(--accent-red);
+    }
+
+    /* ==========================================================================
+       4.5 تنسيقات قسم المراجعات المدمج بالأسفل
+       ========================================================================== */
+    .reviews-section {
+      width: 100%;
+      border-top: 1px solid var(--border-color);
+      padding: 60px 40px;
+      background: linear-gradient(180deg, rgba(6, 9, 19, 0) 0%, rgba(13, 18, 34, 0.3) 100%);
+    }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .reviews-header h2 {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .reviews-header h2 span {
+      color: var(--accent-red);
+      text-shadow: 0 0 10px rgba(255, 0, 60, 0.4);
+    }
+
+    .reviews-header p {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 25px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .review-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-red);
+      box-shadow: 0 8px 25px rgba(255, 0, 60, 0.15);
+    }
+
+    .client-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .client-img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--border-color);
+    }
+
+    .review-card:hover .client-img {
+      border-color: var(--accent-red);
+    }
+
+    .client-details .name {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .client-details .game-bought {
+      font-size: 12px;
+      color: var(--accent-red);
+      font-weight: 600;
+    }
+
+    .stars {
+      color: #ffb800;
+      font-size: 14px;
+      letter-spacing: 2px;
+    }
+
+    .comment {
+      font-size: 14px;
+      color: #b9c4d6;
+      line-height: 1.6;
+    }
+
+    /* ==========================================================================
+       5. الفوتر والتجاوب
+       ========================================================================== */
+    .footer {
+      background-color: #04060c;
+      border-top: 1px solid var(--border-color);
+      padding: 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    @media (max-width: 1024px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        border-left: none;
+        border-bottom: 1px solid var(--border-color);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+      }
+      .hero-section {
+        padding: 30px;
+      }
+      .hero-title {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body dir="rtl">
+
+  <nav class="top-nav">
+    <div class="nav-left">
+      <a href="https://discord.gg/uHRnAf2yJq" class="btn-discord-nav" data-en="Discord" data-ar="ديسكورد">
+        <span>🎮</span> ديسكورد
+      </a>
+      <div class="lang-group">
+        <button class="nav-lang-btn" data-lang="en" onclick="setLanguage('en')">🌐 En</button>
+        <button class="nav-lang-btn" data-lang="ar" onclick="setLanguage('ar')">العربية</button>
+      </div>
+    </div>
+
+    <div class="nav-right-side">
+      <ul class="nav-links">
+        <li><a href="#reviews" data-en="Reviews" data-ar="مراجعات العملاء">مراجعات العملاء</a></li>
+        <li class="active"><a href="index.html" data-en="Store" data-ar="المتجر">المتجر</a></li>
+      </ul>
+
+      <div class="logo-wrapper">
+        <h1 class="logo-text">Nova <span>Zone</span></h1>
+      </div>
+
+      <button class="help-btn-red" title="لوحة التحكم الفخمة">♕</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2 data-en="Game Library" data-ar="مكتبة الألعاب">مكتبة الألعاب</h2>
+        <p class="subtitle" data-en="Choose from the best resources and programs" data-ar="اختر من بين أفضل الموارد والبرامج">اختر من بين أفضل الموارد والبرامج</p>
+      </div>
+
+      <div class="search-container">
+        <input type="text" placeholder="البحث عن لعبة أو برنامج..." class="search-input" data-en-placeholder="Search for a game or program..." data-ar-placeholder="البحث عن لعبة أو برنامج...">
+        <span class="search-icon">🔍</span>
+      </div>
+
+      <div class="stats-box">
+        <div class="stat">
+          <span class="stat-value">ساعه 24 </span>
+          <span class="stat-label" data-en="Support Hours" data-ar="ساعات دعم">دعم الفني بل دسكورد</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">+4,700</span>
+          <span class="stat-label" data-en="Players" data-ar="لاعب">مستعملين الموقع</span>
+        </div>
+      </div>
+
+      <div class="filters">
+        <h3 data-en="Categories" data-ar="الفئات">الفئات</h3>
+        <button class="filter-link active" onclick="filterMods('all')" data-en="All" data-ar="الكل">هكات</button>
+      </div>
+
+      <div class="games" style="max-height: 300px; overflow-y: auto; padding-left: 5px;">
+
+      </div>
+    </aside>
+
+    <main class="main-content">
+      
+      <div class="hero-section">
+        <p class="hero-label" data-en="New" data-ar="الجديد">الجديد وحصري</p>
+        <h1 class="hero-title" data-en="All Supported Games" data-ar="جميع الألعاب والبرامج المدعومة">جميع هكات المدعومة</h1>
+        <p class="hero-desc" data-en="Discover the latest and greatest gaming mods and resources for all your favorite games." data-ar="اكتشف أحدث الموارد والبرامج والأدوات المجهزة بأعلى كفاءة لتوفير تجربة لعب أسطورية واحترافية.">اكتشف أحدث الموارد والبرامج والأدوات المجهزة بأعلى كفاءة لتوفير تجربة لعب أسطورية واحترافية.</p>
+      </div>
+
+      <div class="mods-container"></div>
+      
+    </main>
+  </div>
+
+  <section class="reviews-section" id="reviews">
+    <div class="reviews-header">
+      <h2>آراء و <span>مراجعات العملاء</span></h2>
+      <p>ماذا يقول لاعبونا عن تجربتهم في Nova Zone</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="client-info">
+          <img src="https://cdn.discordapp.com/attachments/1487263360847450112/1514346115615555585/3.jpg?ex=6a3442b9&is=6a32f139&hm=cde439e55858790fc1fe056d54f604bfb1c836efbc4e8e1959b6a4928d8864a0&" class="client-img">
+          <div class="client-details">
+            <div class="name">GNTEL</div>
+            <div class="game-bought">فورتنايت (Fortnite)</div>
+          </div>
+        </div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p class="comment">"المود أسطوري وبدون أي مشاكل، زاد عندي الفريمات بشكل ملحوظ والدعم الفني سريع جداً في الرد."</p>
+      </div>
+
+      
+      <div class="review-card">
+        <div class="client-info">
+          <img src="https://cdn.discordapp.com/attachments/1454699877157310475/1515502904998494219/2c5f7c7eddc4252df6a95a42aafc06f5.png?ex=6a33dad1&is=6a328951&hm=6c5f6d73d93110cab08226bcbd1563e2a306d83b88f50588437c84def0b466cb&" class="client-img">
+          <div class="client-details">
+            <div class="name">𝑨𝒚𝒉𝒂𝒎</div>
+            <div class="game-bought">فايف ام</div>
+          </div>
+        </div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p class="comment">"المود أسطوري وبدون أي مشاكل، زاد عندي الفريمات بشكل ملحوظ والدعم الفني سريع جداً في الرد."</p>
+      </div>
+
+      <div class="review-card">
+        <div class="client-info">
+          <img src="https://cdn.discordapp.com/attachments/1487273548740296836/1514237396017872927/lapd.png?ex=6a33dd78&is=6a328bf8&hm=e8faf0995198db64875454237ffb74e510f04c31feabaf13a1c333f7660d5e65&" class="client-img">
+          <div class="client-details">
+            <div class="name">JoKeR</div>
+            <div class="game-bought">رست (Rust)</div>
+          </div>
+        </div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="comment">"أفضل تجربة شراء أدوات لـ Rust، الحزمة متكاملة وسهلة التثبيت. أنصح الجميع بالتعامل معهم."</p>
+      </div>
+
+      <div class="review-card">
+        <div class="client-info">
+          <img src="https://cdn.discordapp.com/attachments/1487263360847450112/1513161489656316084/IMG_20220912_173808_069.png?ex=6a33e7f4&is=6a329674&hm=f63ad11b37765aa8bdbc63555febc3e4b2782050d833499e03c2f177783ad07e&" class="client-img">
+          <div class="client-details">
+            <div class="name">Mostafa</div>
+            <div class="game-bought">فالورانت (Valorant)</div>
+          </div>
+        </div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p class="comment">"البرنامج ممتاز وآمن جداً، واجهت مشكلة بسيطة بالبداية لكن الدعم ساعدني بملف التشغيل فوراً."</p>
+      </div>
+    </div>
+  </section>
+
+        <div class="review-card">
+        <div class="client-info">
+          <img src="https://cdn.discordapp.com/attachments/1454699877157310475/1513832764061777981/4bb5171300e14a794a47c02bc03eabd8.png?ex=6a345ee0&is=6a330d60&hm=ea243a486a3a78096c5336fb250b8a20d79364873176cfa6aa3538a6f8df94bc&" class="client-img">
+          <div class="client-details">
+            <div class="name">AMMAR</div>
+            <div class="game-bought">فايف ام  (FIVEM)</div>
+          </div>
+        </div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p class="comment">"افضل متجر بي العالم / I BEST SHOP IN THE WORLD"</p>
+      </div>
+    </div>
+  </section>
+
+          <div class="review-card">
+        <div class="client-info">
+          <img src="https://cdn.discordapp.com/attachments/1288146832479883334/1513841569940115607/a328d95b7fbe936aab2bc1c5ebe3a4a7.png?ex=6a33be54&is=6a326cd4&hm=a14f79e96fb6b484a0f18114a7edb1c93e9de2340c29363abe91c2693269d451&" class="client-img">
+          <div class="client-details">
+            <div class="name">VENOM</div>
+            <div class="game-bought">Red-Dead Online</div>
+          </div>
+        </div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p class="comment">"اقوه متجر بي العالم"</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Nova Zone. جميع الحقوق محفوظة.</p>
+    <p>&copy; Owner Dojka </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
